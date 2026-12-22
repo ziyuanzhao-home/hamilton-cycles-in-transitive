@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite the paper for the mathematical results and this version of the software for the Lean formalization."
+type: software
+title: "Hamilton cycles in vertex-transitive graphs (Lean formalization)"
+authors:
+  - family-names: "Ma"
+    given-names: "Jie"
+  - family-names: "Zhao"
+    given-names: "Ziyuan"
+version: "1.0.0"
+repository-code: "https://github.com/ziyuanzhao-home/hamilton-cycles-in-transitive"
+keywords:
+  - "Hamilton cycles"
+  - "vertex-transitive graphs"
+  - "Lean"
+  - "formal verification"

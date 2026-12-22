@@ -1,0 +1,6 @@
+# Preserve the checked files byte for byte on Windows and Unix.
+* -text
+*.lean diff
+*.md diff
+*.json diff
+*.toml diff
